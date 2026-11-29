@@ -5,7 +5,7 @@ public class Assignment extends Task {
         super(title, dueDate, completion);
     }
 
-    public String output(){
+    public String getType(){
         return "ASSIGNMENT";
     }
 }
