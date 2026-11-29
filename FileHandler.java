@@ -2,6 +2,7 @@ import java.io.*;
 import java.time.LocalDate;
 import java.util.ArrayList;
 
+// file formal: one task per line
 public class FileHandler {
     private String filename;
 
@@ -11,7 +12,7 @@ public class FileHandler {
 
     public ArrayList<Task> load() {
         ArrayList<Task> tasks = new ArrayList<>();
-        
+        // try-catch closes file if failed in the middle and prevents program from crashing
         try (BufferedReader reader = new BufferedReader(new FileReader(filename))) {
             String line = reader.readLine();
 
@@ -26,9 +27,9 @@ public class FileHandler {
             }
 
         } catch (FileNotFoundException e) {
-
+            //empty is fine because first time nothing will be in it
         } catch (IOException e) {
-            System.out.println("Could not read " + filename);
+            IO.println("Could not read " + filename);
         }
 
         return tasks;
@@ -49,7 +50,7 @@ public class FileHandler {
             return new Assignment(title, dueDate, completed);
 
         } catch (Exception e) {
-            System.out.println("Skipping unreadable line: " + line);
+            IO.println("Skipping unreadable line: " + line);
             return null;
         }
     }
@@ -60,7 +61,7 @@ public class FileHandler {
                 out.println(task.output());
             }
         } catch (IOException e) {
-            System.out.println("Could not save to " + filename);
+            IO.println("Could not save to " + filename);
         }
     }
 
