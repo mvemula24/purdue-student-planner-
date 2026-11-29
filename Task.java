@@ -1,5 +1,6 @@
 import java.time.LocalDate;
 
+//contains shared aspects of assignments and exams and live in a single list
 public class Task {
     private String title;
     private LocalDate dueDate;
@@ -27,12 +28,13 @@ public class Task {
         this.completion = completion;
     }
 
+    //identifies each task and allows for override
     public String getType(){
         return "TASK";
     }
 
     public String output(){
-        return getType() + "," + title.replace(",", " ") + "," + dueDate + "," + completion;
+        return getType() + "," + title + "," + dueDate + "," + completion;
     }
 
     public String toString(){
