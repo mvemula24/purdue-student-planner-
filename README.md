@@ -8,6 +8,8 @@ Students are responsible for managing assignments and exams across their many cl
 A menu is shown and reads the user's input. Filehandler loads any saved tasks from tasks.csv. TaskManager keeps all tasks in an arraylist and handles adding, sorting, deleting, marking complete and filtering by type. FileHandler writes every task bak to tasks.csv when user quits. 
 
 ## System Diagram
+<img width="1298" height="1101" alt="Flowchart" src="https://github.com/user-attachments/assets/a30e8af1-5509-4391-a664-49cfe978709d" />
+
 
 ## Tech Stack
 - Language: Java
@@ -20,9 +22,9 @@ A menu is shown and reads the user's input. Filehandler loads any saved tasks fr
 
 ## Setup instructions
 1. Check Java is installed (Java Development Kit)
-2. Clone the repo, enter the folder (cd purdue-student-planner-)
-3. Compile (javac *.java)
-4. Run java Main
+2. Clone the repo with terminal and enter the folder (cd purdue-student-planner-)
+3. Compile (javac src/*.java)
+4. Run java Main (java -cp src Main)
 
 Example Run:
 ```
@@ -57,9 +59,10 @@ all saved, bye!
 - [X] Add assignments/ exams with titles and due dates
 - [X] Display tasks based on due dates
 - [X] Mark tasks complete
-- [X] Filter based on assignments and exams
-- [X] Delete tasks and hide comepleted tasks
-- [ ] Weekly or monthly calender view of all tasks
-- [ ] Reminders for upcoming deadlines
+- [X] Delete tasks and hide comepleted tasks (schedule)
+- [X] Filter based on assignments and exams (schedule)
+- [ ] Weekly or monthly calender view of all tasks (schedule)
+- [ ] Reminders for upcoming deadlines (schedule)
 
 ## Demo
+https://drive.google.com/file/d/130YEdEfQmnIBB6gheCvsayI4tPCk9i80/view?usp=sharing 
